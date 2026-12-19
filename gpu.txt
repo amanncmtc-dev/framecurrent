@@ -1,0 +1,9 @@
+# Install the matching CUDA builds of torch and torchvision first.
+-r requirements.txt
+diffusers==0.37.1
+transformers==4.57.6
+accelerate>=1.4,<2
+safetensors>=0.5
+sentencepiece>=0.2
+protobuf>=4.25
+ftfy>=6.2

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+outputs/
+*.mp4
+*.mp4.json
+*.png.json
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+.DS_Store
+*.egg-info/
+build/
+dist/
